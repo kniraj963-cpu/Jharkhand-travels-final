@@ -1,2 +1,0 @@
-# Jharkhand-travels-final
-Final
